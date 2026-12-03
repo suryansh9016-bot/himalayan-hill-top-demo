@@ -36,7 +36,7 @@ h1,h2,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:600}
 .hero{position:relative;min-height:94vh;color:#fff;display:flex;align-items:center;overflow:hidden;background:var(--dark)}
 .slide{position:absolute;inset:0;opacity:0;transition:opacity 1s ease}
 .slide.on{opacity:1}
-.slide img{width:100%;height:100%;object-fit:cover}
+.slide img{width:100%;height:100%;object-fit:cover;object-position:center}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,24,18,.78) 0%,rgba(10,24,18,.45) 45%,rgba(10,24,18,.08) 75%),linear-gradient(180deg,rgba(10,24,18,.45),transparent 30%,transparent 70%,rgba(10,24,18,.35))}
 .hero .content{position:relative;z-index:3;width:100%;padding:130px 0 150px}
 .hero .kicker{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:800;letter-spacing:.28em;text-transform:uppercase}
@@ -87,7 +87,7 @@ h2{font-size:clamp(28px,4.4vw,44px);line-height:1.15;margin:12px 0 14px}
 .filters button{border:1.5px solid var(--gold);background:transparent;color:var(--ink);padding:8px 18px;border-radius:999px;font-weight:800;font-size:13px;cursor:pointer}
 .filters button.on{background:var(--gold);color:#241a05}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.gallery img{width:100%;height:215px;object-fit:cover;border-radius:14px;cursor:pointer}
+.gallery img{width:100%;height:215px;object-fit:cover;object-position:center;border-radius:14px;cursor:pointer}
 .gallery img.hide{display:none}
 .exp{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:28px}
 .exp .card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 28px rgba(20,38,31,.08);display:flex}
@@ -162,8 +162,8 @@ footer .demo{font-size:12px;opacity:.7;margin-top:8px}
 
 <div class="hero" id="home">
   <div class="slide on"><img src="https://pix8.agoda.net/hotelImages/59682286/0/982de4a6cd901f0b33d5f1be52f3bc0e.jpg?ce=0" alt="Himalayan Hill Top Resort exterior"></div>
-  <div class="slide"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QVkAvNaMQSCEKt60Y073qu9P5fnJLCFqrMdOcKx0kIznFBf9wuKkb5S5U9M6g_N5fgg_iPBbrBdHaOicgKD8v4tBXPlqzKfcSBOD96D-RSSDJKacjf3qhU4eNWhW51wax8M8N7tpWuzss=w1400-h1050-k-no" alt="Sunset over hills near Himalayan Hill Top Resort"></div>
-  <div class="slide"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TVOVPQZ1Arlz_iuLvwmFZ_BO1-1n8S79oEzN8-1vPJhyF9d7ytDWDz1LDYsc87EnCiGpqt-BHTEzdsP9JRcNp0D_7bo-MbOvtd5aJIJaOHs9FCghKCCB98_t__dsO72JrvWAjB14uK6Avu=w1400-h1050-k-no" alt="Room at Himalayan Hill Top Resort"></div>
+  <div class="slide"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a8/Bhagirathi_group_of_Himalaya_peaks_Uttarakhand_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Bhagirathi Himalayan peaks in Uttarakhand"></div>
+  <div class="slide"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Panchachuli_Peaks.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Panchachuli snow peaks in Uttarakhand"></div>
   <div class="content">
     <div class="wrap">
       <div class="kicker">A Calm Mountain Stay</div>
@@ -204,7 +204,7 @@ footer .demo{font-size:12px;opacity:.7;margin-top:8px}
       <p class="lead">Himalayan Hill Top Resort is a calm mountain stay in Jwarna, Uttarakhand, offering a perfect blend of nature and comfort. Whether you're here to relax, explore or unwind, our stay promises a memorable hill experience.</p>
       <a class="btn dark-outline" href="#gallery">Learn More →</a>
     </div>
-    <div class="imgbox"><img src="https://pix8.agoda.net/hotelImages/59682286/-1/48ff40906adbf63c7e42b761c58d8648.jpg?ce=0" alt="Himalayan Hill Top Resort with roof terrace"></div>
+    <div class="imgbox"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/View_from_Chaukori%2C_in_the_Pithoragarh_District_of_Uttarakhand%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Himalayan peaks view from Chaukori, Uttarakhand"></div>
   </div>
 </section>
 
@@ -249,10 +249,15 @@ footer .demo{font-size:12px;opacity:.7;margin-top:8px}
     <div class="gallery">
       <img data-cat="property" src="https://pix8.agoda.net/hotelImages/59682286/0/982de4a6cd901f0b33d5f1be52f3bc0e.jpg?ce=0" alt="Himalayan Hill Top Resort exterior">
       <img data-cat="property" src="https://pix8.agoda.net/hotelImages/59682286/-1/48ff40906adbf63c7e42b761c58d8648.jpg?ce=0" alt="Himalayan Hill Top Resort roof terrace">
-      <img data-cat="property" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QVkAvNaMQSCEKt60Y073qu9P5fnJLCFqrMdOcKx0kIznFBf9wuKkb5S5U9M6g_N5fgg_iPBbrBdHaOicgKD8v4tBXPlqzKfcSBOD96D-RSSDJKacjf3qhU4eNWhW51wax8M8N7tpWuzss=w1400-h1050-k-no" alt="Sunset hills near Himalayan Hill Top Resort">
+      <img data-cat="property" src="https://upload.wikimedia.org/wikipedia/commons/a/a8/Bhagirathi_group_of_Himalaya_peaks_Uttarakhand_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Sunset hills near Himalayan Hill Top Resort">
       <img data-cat="rooms" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TVOVPQZ1Arlz_iuLvwmFZ_BO1-1n8S79oEzN8-1vPJhyF9d7ytDWDz1LDYsc87EnCiGpqt-BHTEzdsP9JRcNp0D_7bo-MbOvtd5aJIJaOHs9FCghKCCB98_t__dsO72JrvWAjB14uK6Avu=w1400-h1050-k-no" alt="Himalayan Hill Top Resort room">
       <img data-cat="property" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RFuuEbEqVDFWCPQ7DcAsyC9g_xOPcuPtlTT-kqsy37623RB8wmHnrFT6S5HTL-LZTA5f0_bfuY-ZpS_hqbZVyWj1syD6UXDpsKRrNWJ9E4em8eg4rVKwHXWWFn_A1k46-yyR07oKeKH0Dq=w1400-h1050-k-no" alt="Parking and mountain backdrop at Himalayan Hill Top Resort">
       <img data-cat="property" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q0YuLywS7okAQKjfNeib2CojjdpQ4LhZ2zAmYhSCwDn5Wn12JVlSHlK1aeV1ZC9ofzb4Keqeq7cX5pAhOHfyaqeQY7ZmMJdUwiqEA3D0IE-3_buPzYlpuTdq31YM_2XhzfsSnm5RgWoq3n=w1200-h1600-k-no" alt="Himalayan Hill Top Resort at night">
+      <img data-cat="property" src="https://upload.wikimedia.org/wikipedia/commons/a/a8/Bhagirathi_group_of_Himalaya_peaks_Uttarakhand_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Bhagirathi Himalayan peaks in Uttarakhand">
+      <img data-cat="property" src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Panchachuli_Peaks.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Panchachuli snow peaks in Uttarakhand">
+      <img data-cat="property" src="https://upload.wikimedia.org/wikipedia/commons/d/d2/View_from_Chaukori%2C_in_the_Pithoragarh_District_of_Uttarakhand%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Himalayan view from Chaukori, Uttarakhand">
+      <img data-cat="property" src="https://upload.wikimedia.org/wikipedia/commons/f/f6/Chopta_%28Switzerland_of_the_Orient%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Green Himalayan slopes at Chopta, Uttarakhand">
+
     </div>
   </div>
 </section>
@@ -262,8 +267,8 @@ footer .demo{font-size:12px;opacity:.7;margin-top:8px}
     <div class="sec-kicker">Experiences</div>
     <h2>Slow Days, <span class="gold">Done Right</span></h2>
     <div class="exp">
-      <div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TFkKUbSu4yeZpcR0Zt81k0PWFowKG8e_3dZRoan-9ZqamUUGvVCUT-NJy72bhxEqTAW1TbRN04K89NY1wfWCnJVwb55y3NAduC4yr3BG_xUw10ku_9FPgCKYKFixsMmgNqWs-oSBSRy66s=w1200-h1600-k-no" alt="Mountain valley views around Himalayan Hill Top Resort"><div class="body"><h3>Mountain Views &amp; Walks</h3><p>Green hills all around, fresh air and quiet walks near the property — nature at your doorstep.</p></div></div>
-      <div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QVkAvNaMQSCEKt60Y073qu9P5fnJLCFqrMdOcKx0kIznFBf9wuKkb5S5U9M6g_N5fgg_iPBbrBdHaOicgKD8v4tBXPlqzKfcSBOD96D-RSSDJKacjf3qhU4eNWhW51wax8M8N7tpWuzss=w1400-h1050-k-no" alt="Sunset near Himalayan Hill Top Resort"><div class="body"><h3>Sunset Evenings</h3><p>End the day the mountain way — watch the hills change colour and enjoy the cool evening air.</p></div></div>
+      <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a8/Bhagirathi_group_of_Himalaya_peaks_Uttarakhand_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Bhagirathi Himalayan peaks in Uttarakhand"><div class="body"><h3>Mountain Views &amp; Walks</h3><p>Green hills all around, fresh air and quiet walks near the property — nature at your doorstep.</p></div></div>
+      <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Panchachuli_Peaks.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Panchachuli snow peaks at golden light"><div class="body"><h3>Sunset Evenings</h3><p>End the day the mountain way — watch the hills change colour and enjoy the cool evening air.</p></div></div>
       <div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RFuuEbEqVDFWCPQ7DcAsyC9g_xOPcuPtlTT-kqsy37623RB8wmHnrFT6S5HTL-LZTA5f0_bfuY-ZpS_hqbZVyWj1syD6UXDpsKRrNWJ9E4em8eg4rVKwHXWWFn_A1k46-yyR07oKeKH0Dq=w1400-h1050-k-no" alt="Parking at Himalayan Hill Top Resort"><div class="body"><h3>Easy Parking</h3><p>Parking space at the property, so driving in through the hills is simple and stress-free.</p></div></div>
       <div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TVOVPQZ1Arlz_iuLvwmFZ_BO1-1n8S79oEzN8-1vPJhyF9d7ytDWDz1LDYsc87EnCiGpqt-BHTEzdsP9JRcNp0D_7bo-MbOvtd5aJIJaOHs9FCghKCCB98_t__dsO72JrvWAjB14uK6Avu=w1400-h1050-k-no" alt="Comfortable room at Himalayan Hill Top Resort"><div class="body"><h3>Comfortable Rooms</h3><p>Clean, comfortable rooms made for a restful mountain stay after a day in the hills.</p></div></div>
     </div>
